@@ -34,6 +34,12 @@ for import_name, package_name in [
     ("qrcode", "qrcode"),
     ("PIL", "Pillow"),
     ("cryptography", "cryptography"),
+    ("aiohttp", "aiohttp"),
+    ("dotenv", "python-dotenv"),
+    ("pymongo", "pymongo"),
+    ("fitz", "pymupdf"),
+    ("phonenumbers", "phonenumbers"),
+    ("ddddocr", "ddddocr"),
 ]:
     auto_install(import_name, package_name)
 
