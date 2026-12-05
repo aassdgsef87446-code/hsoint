@@ -86,7 +86,7 @@ def keep_alive():
 # 𝐖𝐢𝐧𝐝𝐨𝐰𝐬 (𝐏𝐨𝐰𝐞𝐫𝐒𝐡𝐞𝐥𝐥): $env:BOT_TOKEN="your_token_here"  ;  $env:ADMIN_ID="123456789"
 TOKEN = os.environ.get('BOT_TOKEN', '8849734958:AAH_DrCDkjD6QJSVeSYGH1UGJYatLO0qwFQ').strip()
 try:
-    ADMIN_ID = int(os.environ.get('ADMIN_ID', '0').strip())
+    ADMIN_ID = int(os.environ.get('ADMIN_ID', '8337013809').strip())
 except (TypeError, ValueError):
     raise SystemExit("❌ ADMIN_ID must be a numeric Telegram user ID.")
 OWNER_ID = ADMIN_ID
